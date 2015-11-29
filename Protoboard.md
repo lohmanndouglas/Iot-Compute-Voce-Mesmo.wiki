@@ -1,0 +1,1 @@
+É uma placa com uma matriz de furos e conexões condutoras utilizadas para a prototipação de circuitos eletrônicos.
