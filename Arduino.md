@@ -1,11 +1,11 @@
-Arduino~\footnote{https://www.arduino.cc/en/Guide/Introduction} é uma plataforma de prototipagem de código aberto baseada na fácil utilização do software e hardware. As placas Arduino são capazes de efetuarem leitura de uma entrada (sensores) e transformar em uma de saída (Atuadores). O projeto Arduino nasceu no Ivrea Interaction Design Institute como uma ferramenta fácil para prototipagem rápida, destinado a estudantes sem conhecimento aprofundado em eletrônica e programação. 
+[Arduino](https://www.arduino.cc/en/Guide/Introduction) é uma plataforma de prototipagem de código aberto baseada na fácil utilização do software e hardware. As placas Arduino são capazes de efetuarem leitura de uma entrada (sensores) e transformar em uma de saída (Atuadores). O projeto Arduino nasceu no Ivrea Interaction Design Institute como uma ferramenta fácil para prototipagem rápida, destinado a estudantes sem conhecimento aprofundado em eletrônica e programação. 
 
 A plataforma Arduino possui uma IDE para a programação e para gravar códigos na placa, a IDE está possui suporte a Linux, Mac e Windows. 
 
 Existem diversas placas de hardware Arduino, sendo a mais comum a Arduino Uno. As placas diferem basicamente no microcontrolador embutido, no número de entradas/saídas, na frequência de processamento e entre outras configurações.
 Neste Material vamos utilizar o Arduino Uno por ser facilmente encontrado no mercado e apresentar baixo custo de aquisição se comparado com outras plataformas de hardware.
 
-A conexão de novos componentes no Arduino é possível por meio de placas de expansão (_shields_), essa placas aumentam as funcionalidades do Arduino. Os _shields_ mais conhecidos são o Ethernet e _shields_ para controle de motores como o da Figura~\ref{fig:motorControl}.  
+A conexão de novos componentes no Arduino é possível por meio de placas de expansão (_shields_), essa placas aumentam as funcionalidades do Arduino. Os _shields_ mais conhecidos são o Ethernet e _shields_ para controle de motores como o da Figura abaixo.  
 
 Colocar imagem shield
 
@@ -25,11 +25,25 @@ A placa pode ser alimentada pela conexão USB ou por uma fonte de alimentação 
 
 O Arduino tem 14 pinos de entradas/saídas digitais conforme a necessidade do projeto. Alguns desses pinos possuem funções especificas como PWM (pinos 3, 5, 6, 9, 10 e 11 ), comunicação serial (pinos 0 e 1) e interrupção externa (pinos 2 e 3). Para interface com o mundo analógico, a placa Arduino Uno possui 6 entradas, onde cada uma tem a resolução de 10 bits.
 
-
-
-
 ## Ambiente de Desenvolvimento Arduino IDE
-O software de desenvolvimento do Arduino é conhecido como [Arduino IDE](https://www.arduino.cc/en/Main/Software) ...
+
+Para programação no Arduino, utiliza-se a linguagem Wiring. O ambiente de programação [Arduino IDE](https://www.arduino.cc/en/Main/Software) oferece recursos que facilitam a criação de aplicações e sua gravação no dispositivo.
+
+Os projetos (Sketches) são escritos na linguagem Wiring e salvos com a extensão '.ino', possuem a estrutura:
+
+```C
+//Inclusão de bibliotecas 
+#include ...
+ 
+//Declaração de variáveis  
+
+void setup() {...}   
+void loop () {...}  
+
+//Funções auxiliares
+```  
+
+A função setup() é o código de inicialização dos componentes, enquanto a função loop é o laço principal do programa, que contém o código que será executado repetidamente.
 
 #Rádio RF - nRF24l01
 
