@@ -6,13 +6,13 @@ Assim esse material é um recurso educacional aberto gerado por alunos e profess
 
 Esse Material tem o objetivo de apresentar os principais conceitos relacionados a Internet das Coisas (IoT) e possibilitar a criação de uma rede IoT. O material está organizado da seguinte forma:
 
-+ Uma visão geral sobre Internet das Coisas
-+ Materiais e Softwares Utilizados
++ [Uma visão geral sobre Internet das Coisas] (Internet das Coisas)
++ [Materiais e Softwares Utilizados] (Materiais e Softwares Utilizados)
    + Arduino
    + Rádio RF - nRF24L01
    + Sensores e Atuadores
    + Biblioteca Mysensors
-+ Infraestrutura da Internet das Coisas
++ [Infraestrutura da Internet das Coisas] (Infraestrutura da Internet das Coisas)
 + Projeto A
 + Projeto B
 + Projeto C
