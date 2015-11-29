@@ -7,7 +7,7 @@ Neste Material vamos utilizar o Arduino Uno por ser facilmente encontrado no mer
 
 A conexão de novos componentes no Arduino é possível por meio de placas de expansão (_shields_), essa placas aumentam as funcionalidades do Arduino. Os _shields_ mais conhecidos são o Ethernet e _shields_ para controle de motores como o da Figura abaixo.  
 
-Colocar imagem shield
+![shield](https://github.com/lohmanndouglas/Iot-Compute-Voce-Mesmo/blob/master/Imagens/MotorShield.jpg?raw=true)
 
 A comunicação do Arduino com _shields_ é realizada pelo protocolo [Serial Peripheral Interface](https://www.arduino.cc/en/Reference/SPI) (SPI) é um protocolo de dados seriais síncronos utilizado em microcontroladores para comunicação entre o microcontrolador e um ou mais periféricos. Também pode ser utilizado entre dois microcontroladores.
 A comunicação SPI sempre tem um master. Isto é, sempre um será o master e o restante será slave. Por exemplo, o Arduino é o master e os outros periféricos são slaves. Esta comunicação contém 4 conexões:
