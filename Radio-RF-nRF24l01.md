@@ -8,6 +8,6 @@ O alcance do módulo varia de 10 metros em ambiente fechado à 50 metros em ambi
 
 Existe uma versão do módulo com antena externa, essa versão possibilita distancia maior de comunicação entre os módulos, porém tem preço mais maior e não é tão compacto quanto o módulo com antena embutida. 
 
-FIGURA NRF
+![nrf24l01](https://github.com/lohmanndouglas/Iot-Compute-Voce-Mesmo/blob/master/Imagens/FNRF24L01-RF-Board-2.jpg?raw=true)
 
 O Arduino é conectado ao radio, essa ligação pode ser observada em [Conectando o Arduino ao Rádio](Conectando o Arduino ao Rádio)
