@@ -1,0 +1,3 @@
+O [Arduino](Arduino) foi a escolha para esse projeto, pois tem consumo de energia baixo, é fácil de programar,muitas bibliotecas já estão implementadas e são livres para uso, além disso, é um hardware livre. 
+
+Apesar de não ter um poder computacional muito alto, é ideal para uso nesse projeto. Além disso, ele tem pinos (22 no total) que são ideais para conectar sensores e botões. Outra característica é que o Arduino não possui sistema operacional.
