@@ -1,0 +1,1 @@
+Para conectar os sensores e atuadores a placa do Arduino, é utilizado cabo jumper. Podem ser encontrado em 3 combinações: macho-macho, macho-femea e femea-femea.
