@@ -1,0 +1,1 @@
+O relé é um dispositivo eletromecânico capaz de desligar ou ligar outros dispositivos. Basicamente, o relé é acionado quando uma corrente elétrica passa a percorrer as espiras da bobina do mesmo, criando assim a um campo magnético que atrai ou repele uma alavanca responsável por ativar ou desligar o outro componente ligado ao relé.
