@@ -1,5 +1,5 @@
 descrever
 
 Os principais atuadores utilizados neste material são:
-+ [Relé](rele)
++ [Relé](relé)
 + [LED](LED)
