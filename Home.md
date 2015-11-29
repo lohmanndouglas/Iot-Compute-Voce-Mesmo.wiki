@@ -8,10 +8,6 @@ Esse Material tem o objetivo de apresentar os principais conceitos relacionados 
 
 + [Uma visão geral sobre Internet das Coisas] (Internet das Coisas)
 + [Materiais e Softwares Utilizados] (Materiais e Softwares Utilizados)
-   + Arduino
-   + Rádio RF - nRF24L01
-   + Sensores e Atuadores
-   + Biblioteca Mysensors
 + [Infraestrutura da Internet das Coisas] (Infraestrutura da Internet das Coisas)
 + Projeto A
 + Projeto B
