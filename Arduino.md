@@ -25,7 +25,7 @@ A placa pode ser alimentada pela conexão USB ou por uma fonte de alimentação 
 
 O Arduino tem 14 pinos de entradas/saídas digitais conforme a necessidade do projeto. Alguns desses pinos possuem funções especificas como PWM (pinos 3, 5, 6, 9, 10 e 11 ), comunicação serial (pinos 0 e 1) e interrupção externa (pinos 2 e 3). Para interface com o mundo analógico, a placa Arduino Uno possui 6 entradas, onde cada uma tem a resolução de 10 bits.
 
-![unofrente](https://github.com/lohmanndouglas/Iot-Compute-Voce-Mesmo/blob/master/Imagens/arduino.jpg?raw=true|x10px)
+![unofrente|x300px](https://github.com/lohmanndouglas/Iot-Compute-Voce-Mesmo/blob/master/Imagens/arduino.jpg?raw=true)
 
 ## Ambiente de Desenvolvimento Arduino IDE
 
